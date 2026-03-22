@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1001",
+    "amount": 1250.0,
+    "category": "Food",
+    "description": "Grocery run",
+    "date": "2026-03-01"
+  },
+  {
+    "id": "1002",
+    "amount": 3500.0,
+    "category": "Transport",
+    "description": "Monthly metro pass",
+    "date": "2026-03-03"
+  },
+  {
+    "id": "1003",
+    "amount": 12000.0,
+    "category": "Housing",
+    "description": "Rent contribution",
+    "date": "2026-03-05"
+  },
+  {
+    "id": "1004",
+    "amount": 800.0,
+    "category": "Entertainment",
+    "description": "Netflix + Spotify",
+    "date": "2026-03-08"
+  },
+  {
+    "id": "1005",
+    "amount": 2200.0,
+    "category": "Shopping",
+    "description": "New headphones",
+    "date": "2026-03-10"
+  },
+  {
+    "id": "1006",
+    "amount": 450.0,
+    "category": "Health",
+    "description": "Pharmacy",
+    "date": "2026-03-12"
+  },
+  {
+    "id": "1007",
+    "amount": 1800.0,
+    "category": "Food",
+    "description": "Restaurants",
+    "date": "2026-03-15"
+  },
+  {
+    "id": "1008",
+    "amount": 600.0,
+    "category": "Utilities",
+    "description": "Electricity bill",
+    "date": "2026-02-05"
+  },
+  {
+    "id": "1009",
+    "amount": 5000.0,
+    "category": "Travel",
+    "description": "Weekend trip",
+    "date": "2026-02-14"
+  },
+  {
+    "id": "1010",
+    "amount": 1500.0,
+    "category": "Education",
+    "description": "Online course",
+    "date": "2026-01-20"
+  }
+]
